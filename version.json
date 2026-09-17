@@ -1,0 +1,13 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "changelog": "Bản phát hành đầu tiên có cơ chế tự cập nhật an toàn.",
+  "mandatory": false,
+  "downloads": {
+    "universal": {
+      "url": "https://github.com/ffantasy94/HungTV-Releases/releases/download/v1.0/HungTV-1.0.apk",
+      "sha256": "e300155e45c34da2046a7d0584997a3ed3426a755ce58d3c680d58582ea60dd8",
+      "size": 6568333
+    }
+  }
+}
