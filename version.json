@@ -1,13 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "changelog": "Thêm nguồn NguonC và trình phát nội dung nhúng.",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "changelog": "Lọc phim ghép (thể loại + năm + quốc gia + âm thanh), chọn Thuyết minh/Lồng tiếng và nhớ lựa chọn, tìm kiếm thông minh hơn.",
   "mandatory": false,
   "downloads": {
     "universal": {
-      "url": "https://github.com/ffantasy94/HungTV-Releases/releases/download/v1.1/HungTV-1.1.apk",
-      "sha256": "ea575d819e9d98287e2711940cecaaf85aa548657f18626a05d70783b000478f",
-      "size": 6584804
+      "url": "https://github.com/ffantasy94/HungTV-Releases/releases/download/v1.2/HungTV-1.2.apk",
+      "sha256": "50629dd1ed74ab4ce8bfd14cb7fef6718252e4859f9d2ba8f671244e360cd1ea",
+      "size": 6696575
     }
   }
 }
