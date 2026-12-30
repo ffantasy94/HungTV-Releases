@@ -1,13 +1,13 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "changelog": "Xem chi tiết thay đổi trong GitHub Release.",
   "mandatory": false,
   "downloads": {
     "universal": {
-      "url": "https://github.com/ffantasy94/HungTV-Releases/releases/download/v1.9/HungTV-1.9.apk",
-      "sha256": "7120e0213101dec2474aa85035ab327c1a2807b3c00ecd8afbe8cb2a537462f4",
-      "size": 6734430
+      "url": "https://github.com/ffantasy94/HungTV-Releases/releases/download/v1.10/HungTV-1.10.apk",
+      "sha256": "b9615368c107ac97e8ee584e24dcab9aba153d7e0e90138b49a046c05d32211a",
+      "size": 6734434
     }
   }
 }
